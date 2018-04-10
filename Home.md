@@ -6,12 +6,9 @@
 ### 스케줄
 | 순서 | 과제 | 시간 |
 | :------------ | :-----------: | -------------------: | 
-|1 | [소리데이터 수집 & 진동 구현]
-(https://github.com/jisoo97/Gun-Haptics/wiki/%EC%86%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-&-%EC%A7%84%EB%8F%99-%EB%8D%B0%EC%9D%B4%ED%84%B0)| 4/30 | 
-|2 | [반동 데이터 수집 & 반동 구현]
-(https://github.com/jisoo97/Gun-Haptics/wiki/%EB%B0%98%EB%8F%99%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%26-%EB%B0%98%EB%8F%99)| 4/30 | 
-|3 | [기계 장비 조작 & 디자인]
-(https://github.com/jisoo97/Gun-Haptics/wiki/%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84-%EC%A1%B0%EC%9E%91-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8) | 4/30 |
+|1 | [소리데이터 수집 & 진동 구현](https://github.com/jisoo97/Gun-Haptics/wiki/%EC%86%8C%EB%A6%AC%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-&-%EC%A7%84%EB%8F%99-%EB%8D%B0%EC%9D%B4%ED%84%B0)| 4/30 | 
+|2 | [반동 데이터 수집 & 반동 구현](https://github.com/jisoo97/Gun-Haptics/wiki/%EB%B0%98%EB%8F%99%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%26-%EB%B0%98%EB%8F%99)| 4/30 | 
+|3 | [기계 장비 조작 & 디자인](https://github.com/jisoo97/Gun-Haptics/wiki/%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84-%EC%A1%B0%EC%9E%91-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8) | 4/30 |
 |3 | 온도 상승| 5/6 |
 |4 | 소리 병합| 5/6 |
 |5 | 과녁 3d| 5/20 |
